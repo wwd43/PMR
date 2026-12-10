@@ -51,4 +51,6 @@ Task keys are `arc-c`, `arc-e`, `obqa`, and `piqa`. Training saves a separate ad
 
 See [experiment commands](experiments/README.md) for native zero-shot evaluation and the three diagnostic pipelines. The release has been checked for Python syntax, configuration parsing, and the listed experiment CLI help. Full GPU training and evaluation have not been rerun for this assembled release.
 
-Third-party license terms are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+## License
+
+Original contributions to PMR are licensed under the [MIT License](LICENSE), unless a file or component specifies otherwise. Third-party components retain their existing licenses and copyright notices, including MIT and Apache-2.0. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for component-specific terms.
